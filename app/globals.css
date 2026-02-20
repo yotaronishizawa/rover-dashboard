@@ -3,6 +3,15 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  /* Gym Tracker Design Variables */
+  --primary: #FF6B6B;
+  --text-primary: #1A1A1A;
+  --text-secondary: #9CA3AF;
+  --text-tertiary: #6B7280;
+  --bg-secondary: #F6F7F8;
+  --border-color: #F3F4F6;
+  --tab-inactive: #D1D5DB;
 }
 
 @theme inline {
@@ -16,6 +25,16 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+  }
+}
+
+@layer base {
+  html, body {
+    height: 100%;
+  }
+
+  .font-dm-sans {
+    font-family: "DM Sans", sans-serif;
   }
 }
 
